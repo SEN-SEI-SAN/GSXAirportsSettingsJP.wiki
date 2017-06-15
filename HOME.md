@@ -13,3 +13,13 @@ FSDreamTeam GSX用の空港設定ファイル集です。
 ## Download newest
 [Rev1 2017/06/16](https://github.com/SEN-SEI-SAN/GSXAirportsSettingsJP/releases/tag/rev1_rc)  
 
+## Recording status in newest release
+Rev1  
+2017/06/16  
+| Airport Name(ICAO code) | Name for Add-on | Status |
+Narita Intl(RJAA)  | WingCreation RJAA  | rev.1 New (Keep under construction. This time finish is only Terminal 1)
+Toyama(RJNT)  | FS Scenery Atelier RJNT  | rev.1 New
+Shizuoka(RJNS)  | WingCreation RJNS  | rev.1 New
+Osaka Intl(RJOO)  | TechnoBrain FSAC RJOO  | rev.1 New (Keep under construction)
+Kitakyushu (RJFR)  | GEGE RJFR  | rev.1 New
+Miyazaki(RJFM)  | FS Scenery Atelier RJFM  | rev.1 New
