@@ -1,5 +1,4 @@
 ![top image](wiki/top.jpg)
-# GSXAirportsSettingsJP
   
 ## About
 Airport setting files for FSDreamTeam GSX.  
