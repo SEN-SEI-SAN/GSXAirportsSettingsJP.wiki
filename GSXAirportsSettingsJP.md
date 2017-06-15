@@ -3,7 +3,7 @@
 ## About
 Airport setting files for FSDreamTeam GSX.  
 Includes Japanese Add-on scenery airports.  
-From volunteer of Japanese Flight simmers !!
+From volunteer of Japanese Flight Simmers.
 
 ## 概要
 FSDreamTeam GSX用の空港設定ファイル集です。  
