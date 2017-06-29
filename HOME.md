@@ -11,4 +11,4 @@ FSDreamTeam GSX用の空港設定ファイル集です。
 国内のシマー有志により作成されています。
 
 ## Download newest
-[Rev2 2017/06/21](https://github.com/SEN-SEI-SAN/GSXAirportsSettingsJP/releases/tag/rev2)
+[Rev3 2017/06/29](https://github.com/SEN-SEI-SAN/GSXAirportsSettingsJP/releases/tag/rev3)
